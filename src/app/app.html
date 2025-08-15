@@ -1,11 +1,18 @@
-<h1>App Pages</h1>
-<div class="row">
-  <div class="col-6">
-    <p>Data Binding Component.</p>
-    <app-data-binding>  </app-data-binding>
-  </div>
-  <div class="col-6">
-    <p>User Component.</p>
-    <app-user>  </app-user>
-  </div>
+<nav class="navbar bg-dark navbar-dark navbar-expand-sm">
+<div class="container-fluid">
+
+  <!-- Links -->
+  <ul class="nav navbar-nav" style="visibility: visible;">
+    <li class="nav-item">
+      <a class="nav-link active" routerLink="user-page">User</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link active" routerLink="data-binding-page">Data-Binding</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link " routerLink="javascript:void(0)">Disabled</a>
+    </li>
+  </ul>
 </div>
+</nav>
+<router-outlet> </router-outlet>
