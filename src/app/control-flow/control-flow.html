@@ -1,0 +1,31 @@
+<p>control-flow works!</p>
+<br>
+<br>
+<div class="row">
+    <div class="col-3">
+        @if (isVisible()) {
+            <input type="text" placeholder="Enter Your Name First Name">
+        }@else {
+            <p>Input is hidden</p>
+        }
+    </div>
+
+    <div class="col-3">
+        <input *ngIf="isVisible()" type="text" placeholder="Enter Your Second Name">
+    </div>
+
+    <div class="col-3">
+        <button class="btn btn-danger" (click)="toggleVisibility()">hide</button>
+        <button class="btn btn-success" (click)="toggleVisibility()">Show</button>
+    </div>
+</div>
+<div class="row">
+    <div class="col-3">
+       <p> ng for loop</p>
+         <ul>
+            <li *ngFor="let item of items()">{{ item }}</li>
+          </ul>
+    </div>
+</div>
+<br>
+<br>
