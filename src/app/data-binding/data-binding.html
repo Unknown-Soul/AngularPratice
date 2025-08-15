@@ -1,2 +1,58 @@
 
 <h2>hi I am from data-binding</h2>
+<br>
+<br>
+<div class="row">
+  <div class="col-md-4">
+    <h3>Interpolation</h3>
+    <p>{{name}}</p>
+  </div>
+  <div class="col-md-4">
+    <h3>Property Binding</h3>
+    <p [class.active]="isActive">This is a property binding example.</p>
+  </div>
+  <div class="col-md-4">
+    <h3>Class Binding</h3>
+    <p [class]="className">This is a class binding example.</p>
+  </div>
+</div>
+<br>
+<br>
+<div class="row">
+  <div class="col-md-4">
+    <h3>Event Binding</h3>
+    <button (click)="showAlert()">Click Me</button>
+  </div>
+
+  <div class="col-md-4">
+    <h3>Event Binding With Paramter</h3>
+    <button (click)="changeData('dotnet')">Change to dotnet</button>
+  </div>
+
+   <div class="col-md-4">
+    <h3>Change Event</h3>
+    <h3>change alert</h3>
+        <select (change)="changeAlert($event)">
+        <option value="Delhi">Delhi</option>
+        <option value="Nagpur">Nagpur</option>
+        <option value="Noida">Noida</option>
+        </select>
+    </div>
+  </div>
+  <br>
+  <br>
+  <div class="row">
+    <div class="col-md-4">
+      <h3>Two Way Binding</h3>
+      <input type="text" [(ngModel)]="name2" />
+    </div>
+    <div class="col-md-4">
+      <input type="text" [(ngModel)]="name2" placeholder="Enter your name">
+      <h3>change alert</h3>
+        <select [(ngModel)]="name2" >
+        <option value="Delhi">Delhi</option>
+        <option value="Nagpur">Nagpur</option>
+        <option value="Noida">Noida</option>
+        </select>
+    </div>
+</div>
