@@ -1,1 +1,25 @@
 <p>dynamic-css-class works!</p>
+
+<div class="row">
+    <div class="col-3" [ngStyle]="{'border': '1px solid ' + borderColor}">
+        <div class="p-4" [ngClass]="divClass">
+            Div - {{ divClass }}
+            <br>
+            border - {{ borderColor }}
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-3">
+        <div class="p-4">
+            <input type="text" [(ngModel)]="divClass" class="form-control" placeholder="Enter CSS class name"> 
+        </div>
+    </div>
+    <br>
+    <div class="col-3">
+        <div class="p-4">
+            <input type="text" [(ngModel)]="borderColor" class="form-control" placeholder="Enter CSS class name"> 
+        </div>
+    </div>
+</div>
