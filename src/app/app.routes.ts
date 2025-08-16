@@ -3,6 +3,7 @@ import { User } from './user/user';
 import { DataBinding } from './data-binding/data-binding';
 import { ControlFlow } from './control-flow/control-flow';
 import { DynamicCssClass } from './dynamic-css-class/dynamic-css-class';
+import { Employee } from './employee/employee';
 
 export const routes: Routes = [
     //default route
@@ -26,5 +27,9 @@ export const routes: Routes = [
     {
         path: 'dynamic-css-class',
         component: DynamicCssClass
+    },
+    {
+        path: 'employee-page',
+        component: Employee
     }
 ];
