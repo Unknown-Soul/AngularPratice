@@ -1,5 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, inject, OnInit } from '@angular/core';
+import { IEmployee } from '../model/employee.model';
 
 @Component({
   selector: 'app-employee',
@@ -10,7 +11,7 @@ import { Component, inject, OnInit } from '@angular/core';
 export class Employee implements OnInit {
   http = inject(HttpClient);
 
-  employees: any[] = [];
+  employees: IEmployee[] = [];
 
   ngOnInit(): void {
     this.getEmployees();

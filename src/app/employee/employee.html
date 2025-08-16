@@ -36,15 +36,15 @@
                @for (item of employees; track $index) {
 
                 <tr>
-                  <td>{{ $index + 1}}</td>
+                  <td>{{ item.employeeId}}</td>
                   <td>{{ item.fullName }}</td>
                   <td>{{ item.email }}</td>
                   <td>{{ item.phone }}</td>
-                  <td>{{ item.department }}</td>
-                  <td>{{ item.designation }}</td>
+                  <td>{{ item.departmentName }}</td>
+                  <td>{{ item.designationName }}</td>
                   <td>
-                    <button class="btn btn-sm btn-warning" (click)="editEmployee(item.id)">Edit</button>
-                    <button class="btn btn-sm btn-danger" (click)="deleteEmployee(item.id)">Delete</button>
+                    <button class="btn btn-sm btn-warning" (click)="editEmployee(item.employeeId)">Edit</button>
+                    <button class="btn btn-sm btn-danger" (click)="deleteEmployee(item.employeeId)">Delete</button>
                   </td>
                 </tr>
                }
