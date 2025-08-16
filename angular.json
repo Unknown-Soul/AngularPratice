@@ -58,6 +58,9 @@
             },
             "development": {
               "buildTarget": "sample_application_1:build:development"
+            },
+            "options": {
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"
